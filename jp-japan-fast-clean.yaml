@@ -1,8 +1,11 @@
-# JP Clean/Fast subscription (generated 2026-12-21 20:30 CST)
+# JP Clean/Fast subscription (optimized 2026-12-22 00:40 CST)
 # 节点 server 直接用 IP，避开 Clash Verge 内置 DNS 解析 www.zzh9.cc.cd 失败的问题
-# 家宽纯净: edgetunnel JP TURN, CheckTurn风险值<=11, 家宽=是 (8)
-# 快捷纯净: edgetunnel JP TURN, CheckTurn风险值<=20, 家宽=否 (4)
-# 快速(非纯净): laomao JP anytls, 共享出口 139.162.114.149, fraud 55 (10)
+# 2026-12-22 实测 Cloudflare 风控(100-风控值越高越好): 111.171.194.150=65, 110.5.44.110=82, 其余 94-98
+# JP-纯净-Auto: 仅保留 CF 风控最低的 2 个(家宽纯净-01=CF65 / 家宽纯净-06=CF82), 自动测速选择
+# JP-家宽纯净-Auto: 8 个日本家宽 edgetunnel TURN (CheckTurn 风险值<=11, 家宽=是)
+# JP-快捷纯净-Auto: 4 个日本快捷 edgetunnel TURN (CheckTurn 风险值<=20, 家宽=否)
+# JP-快速-Auto: 10 个 laomao JP anytls (延迟最低, 但共享出口 CF 风控 94-98)
+# 注: 免费 TURN/代理出口 IP 被多人共用, CF 风控普遍偏高; 真正低风控需要独享住宅 IP
 proxies:
 - name: JP-家宽纯净-01
   server: 172.66.44.95
@@ -340,20 +343,10 @@ proxy-groups:
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
-  tolerance: 100
+  tolerance: 50
   proxies:
   - JP-家宽纯净-01
-  - JP-家宽纯净-02
-  - JP-家宽纯净-03
-  - JP-家宽纯净-04
-  - JP-家宽纯净-05
   - JP-家宽纯净-06
-  - JP-家宽纯净-07
-  - JP-家宽纯净-08
-  - JP-快捷纯净-01
-  - JP-快捷纯净-02
-  - JP-快捷纯净-03
-  - JP-快捷纯净-04
 - name: JP-家宽纯净-Auto
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -361,11 +354,11 @@ proxy-groups:
   tolerance: 100
   proxies:
   - JP-家宽纯净-01
+  - JP-家宽纯净-06
   - JP-家宽纯净-02
   - JP-家宽纯净-03
   - JP-家宽纯净-04
   - JP-家宽纯净-05
-  - JP-家宽纯净-06
   - JP-家宽纯净-07
   - JP-家宽纯净-08
 - name: JP-快捷纯净-Auto
@@ -384,15 +377,15 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - JP-快速-01
-  - JP-快速-02
-  - JP-快速-03
-  - JP-快速-04
-  - JP-快速-05
-  - JP-快速-06
-  - JP-快速-07
-  - JP-快速-08
-  - JP-快速-09
   - JP-快速-10
+  - JP-快速-06
+  - JP-快速-08
+  - JP-快速-03
+  - JP-快速-09
+  - JP-快速-04
+  - JP-快速-02
+  - JP-快速-01
+  - JP-快速-05
+  - JP-快速-07
 rules:
 - MATCH,JP-Select
