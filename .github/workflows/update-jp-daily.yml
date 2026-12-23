@@ -2,7 +2,7 @@ name: Update Japan daily subscription
 
 on:
   schedule:
-    - cron: "30 23 * * *"   # 北京时间每天 07:30
+    - cron: "30 */3 * * *"   # 每 3 小时刷新一次（北京 08:30/11:30/14:30/17:30/20:30/23:30/02:30/05:30）
   workflow_dispatch:
 
 permissions:
