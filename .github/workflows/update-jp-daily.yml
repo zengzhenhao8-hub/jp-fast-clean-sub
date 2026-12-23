@@ -1,0 +1,83 @@
+name: Update Japan daily subscription
+
+on:
+  schedule:
+    - cron: "30 23 * * *"   # 北京时间每天 07:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install pyyaml
+
+      - name: Download mihomo
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, urllib.request
+          rel = json.load(urllib.request.urlopen("https://api.github.com/repos/MetaCubeX/mihomo/releases/latest"))
+          asset = next(a for a in rel["assets"] if "linux-amd64-compatible" in a["name"] and (a["name"].endswith(".gz") or a["name"].endswith(".zip")))
+          data = urllib.request.urlopen(asset["browser_download_url"]).read()
+          open("/tmp/mihomo.bin", "wb").write(data)
+          open("/tmp/mihomo.name", "w").write(asset["name"])
+          PY
+          NAME=$(cat /tmp/mihomo.name)
+          if [[ "$NAME" == *.zip ]]; then
+            python - <<'PY'
+          import zipfile
+          z = zipfile.ZipFile("/tmp/mihomo.bin")
+          n = next(x for x in z.namelist() if x.endswith("mihomo"))
+          open("/tmp/mihomo", "wb").write(z.read(n))
+          PY
+          else
+            gunzip -c /tmp/mihomo.bin > /tmp/mihomo
+          fi
+          chmod +x /tmp/mihomo
+          /tmp/mihomo -v
+
+      - name: Update Japan nodes
+        env:
+          EDPSF_SUB_URL: ${{ secrets.EDPSF_SUB_URL }}
+          MIHOMO_BIN: /tmp/mihomo
+          OUT_YAML: jp-daily.yaml
+          REPORT_MD: jp-daily-report.md
+        run: python scripts/update_jp_daily.py
+
+      - name: Commit and push
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jp-daily.yaml jp-daily-report.md
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "Update Japan daily subscription $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
+
+      - name: Purge jsDelivr cache
+        shell: bash
+        run: |
+          curl -sS "https://purge.jsdelivr.net/gh/zengzhenhao8-hub/jp-fast-clean-sub@main/jp-daily.yaml" || true
+          curl -sS "https://purge.jsdelivr.net/gh/zengzhenhao8-hub/jp-fast-clean-sub@main/jp-daily-report.md" || true
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jp-daily-report
+          path: jp-daily-report.md
