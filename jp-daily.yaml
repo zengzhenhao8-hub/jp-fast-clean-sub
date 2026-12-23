@@ -1,6 +1,7 @@
-# 日本每日精选（2026-12-23 22:43 北京时间更新，共 17 个实测可用节点）
-# 来源：edpsfna4k 的 edgetunnel 订阅（日本候选 17 个），每日自动实测
-# 分组：JP-推荐-Auto=干净家宽里最快的；JP-纯净-Auto=fraud<=30；JP-快速-Auto=带宽最高；JP-全部-Auto=全部可用
+# 日本每日精选（2026-12-24 03:14 北京时间更新，共 15 个实测可用节点）
+# 来源：edpsfna4k 的 edgetunnel 订阅（日本候选 15 个），自动实测
+# 稳定性：每个节点测 3 轮连通；JP-稳定-Auto=多轮全通+干净+家宽优选的 fallback 组（当前节点失效才切换）
+# 分组：JP-推荐-Auto=干净家宽（多轮稳定优先）；JP-纯净-Auto=fraud<=30；JP-快速-Auto=带宽最高；JP-全部-Auto=全部可用
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -25,23 +26,6 @@ dns:
   - https://dns.alidns.com/dns-query
   - https://doh.pub/dns-query
 proxies:
-- name: SSTP1.7MB日本2-本地家宽
-  server: 172.64.229.146
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPEhASRg8YERdASEpcAAlIRw5GRBNcQU8RFQUQFhUMEwARDEFbEQ1EGg9cXBFHQ1lfBEYXR0IUXFYFV1UFVlVSXEwMEQFdURQDDwYSFAEWQw1BWRoIUFMeV0k=
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
 - name: SSTP日本3-家宽
   server: 23.227.38.74
   port: 443
@@ -71,23 +55,6 @@ proxies:
   network: ws
   ws-opts:
     path: /video/HkAXGBRWFFkPEhASRg8YERdASEpcAAlIRw5GRBNcQU8RFQUQFhUMEwARDEFbEQ1EGg9cXBFHQ1lfBEYXR0QRUA9bAE5FFQpOU1ZNDhRWWARaTw0DQg8YERJcX0wQW1AZVkk=
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-- name: 10.7MB日本1-本地家宽
-  server: 172.64.229.173
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GA1ICTVYdUVBNVFNTQ0gRRgxfFUFcBRkDCx8=
     headers:
       Host: edpxpsm57.pages.dev
   ech-opts:
@@ -162,7 +129,7 @@ proxies:
     enable: true
     query-server-name: cloudflare-ech.com
 - name: 0.23MB日本6-家宽
-  server: 172.64.229.173
+  server: 141.193.213.21
   port: 443
   type: vless
   uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
@@ -178,127 +145,8 @@ proxies:
   ech-opts:
     enable: true
     query-server-name: cloudflare-ech.com
-- name: 10.1MB日本2-本地家宽
-  server: 172.64.229.146
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GA1ECTVIAUkpSU1tNWVERGkFdDhESFBcHB1ULUA==
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-- name: 5.6MB日本3-本地家宽
-  server: 172.64.229.173
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GAFILTVICUkpRVlZNUFMLFE8PEQwUQg8OAFYEFUU=
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-- name: 4.2MB日本4-本地家宽
-  server: 172.64.229.146
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GA1UCTVEGVEpRVVBNU1YAFE8PEQwUQg8OAFYEFUU=
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-- name: 3.1MB日本5-本地家宽
-  server: 172.64.229.173
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GAFEATVIDS1VbUExXQ0gRRgxfFUFcBRkDCx8=
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-- name: 2.9MB日本6-本地家宽
-  server: 172.64.229.146
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GB1ocUloDS1VQV0xSVlYRGkFdDhESFBcHB1ULUA==
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-- name: SSTP2.0MB日本1-本地家宽
-  server: 172.64.229.173
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPEhASRg8YERdASEpcAAlIRw5GRBNcQU8RFQUQFhUMEwARDEFbEQ1EGg9cXBFHQ1lfBEYXR0IUXFACW1QEUlxTVkwMEQFdURQDDwYSFAEWQw1BWRoIUFYZUkk=
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-- name: 9.5MB日本7-本地家宽
-  server: 172.64.229.173
-  port: 443
-  type: vless
-  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
-  tls: true
-  skip-cert-verify: false
-  servername: edpxpsm57.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/HkAXGBRWFFkPFRYUWA8YERdASEpcAAlIRw5GRgZBF0EfRxQCFhEUDhZXFFkPFQYVQg8YEQpcXkxcAAlIRw5GA1IDTVIEVEpSXFZNUFEDFE8PEQwUQg8OAFYEFEU=
-    headers:
-      Host: edpxpsm57.pages.dev
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-- name: 9.3MB日本8-本地家宽
-  server: 172.64.229.146
+- name: 0.67MB日本1-本地家宽
+  server: 23.227.38.74
   port: 443
   type: vless
   uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
@@ -314,99 +162,232 @@ proxies:
   ech-opts:
     enable: true
     query-server-name: cloudflare-ech.com
+- name: 0.62MB日本2-本地家宽
+  server: 104.18.23.19
+  port: 443
+  type: vless
+  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
+  tls: true
+  skip-cert-verify: false
+  servername: edpxpsm57.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GA1UCTVEGVEpRVVBNU1YAFE8PEQwUQg8OAFYEFUU=
+    headers:
+      Host: edpxpsm57.pages.dev
+  ech-opts:
+    enable: true
+    query-server-name: cloudflare-ech.com
+- name: 0.58MB日本3-本地家宽
+  server: 141.193.213.21
+  port: 443
+  type: vless
+  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
+  tls: true
+  skip-cert-verify: false
+  servername: edpxpsm57.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GA1ECTVIAUkpSU1tNWVERGkFdDhESFBcHB1ULUA==
+    headers:
+      Host: edpxpsm57.pages.dev
+  ech-opts:
+    enable: true
+    query-server-name: cloudflare-ech.com
+- name: 0.56MB日本4-本地家宽
+  server: 104.16.4.14
+  port: 443
+  type: vless
+  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
+  tls: true
+  skip-cert-verify: false
+  servername: edpxpsm57.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GAFEATVIDS1VbUExXQ0gRRgxfFUFcBRkDCx8=
+    headers:
+      Host: edpxpsm57.pages.dev
+  ech-opts:
+    enable: true
+    query-server-name: cloudflare-ech.com
+- name: 0.56MB日本5-本地家宽
+  server: 23.227.38.74
+  port: 443
+  type: vless
+  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
+  tls: true
+  skip-cert-verify: false
+  servername: edpxpsm57.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GAFILTVICUkpRVlZNUFMLFE8PEQwUQg8OAFYEFUU=
+    headers:
+      Host: edpxpsm57.pages.dev
+  ech-opts:
+    enable: true
+    query-server-name: cloudflare-ech.com
+- name: 0.56MB日本6-本地家宽
+  server: 104.18.23.19
+  port: 443
+  type: vless
+  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
+  tls: true
+  skip-cert-verify: false
+  servername: edpxpsm57.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/HkAXGBRWFFkPFRYUWA8YERdASEpcAAlIRw5GRgZBF0EfRxQCFhEUDhZXFFkPFQYVQg8YEQpcXkxcAAlIRw5GA1IDTVIEVEpSXFZNUFEDFE8PEQwUQg8OAFYEFEU=
+    headers:
+      Host: edpxpsm57.pages.dev
+  ech-opts:
+    enable: true
+    query-server-name: cloudflare-ech.com
+- name: 0.55MB日本7-本地家宽
+  server: 141.193.213.21
+  port: 443
+  type: vless
+  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
+  tls: true
+  skip-cert-verify: false
+  servername: edpxpsm57.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GA1ICTVYdUVBNVFNTQ0gRRgxfFUFcBRkDCx8=
+    headers:
+      Host: edpxpsm57.pages.dev
+  ech-opts:
+    enable: true
+    query-server-name: cloudflare-ech.com
+- name: 0.54MB日本8-本地家宽
+  server: 104.16.4.14
+  port: 443
+  type: vless
+  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
+  tls: true
+  skip-cert-verify: false
+  servername: edpxpsm57.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/HkAXGBRWFFkPFRYUWA8YEQpcXkxcAAlIRw5GB1ocUloDS1VQV0xSVlYRGkFdDhESFBcHB1ULUA==
+    headers:
+      Host: edpxpsm57.pages.dev
+  ech-opts:
+    enable: true
+    query-server-name: cloudflare-ech.com
 proxy-groups:
 - name: JP-Select
   type: select
   proxies:
+  - JP-稳定-Auto
   - JP-推荐-Auto
   - JP-纯净-Auto
   - JP-快速-Auto
   - JP-全部-Auto
   - DIRECT
-  - SSTP1.7MB日本2-本地家宽
   - SSTP日本3-家宽
   - SSTP日本4-家宽
-  - 10.7MB日本1-本地家宽
   - 0.29MB日本2-家宽
   - 0.29MB日本3-家宽
   - 0.28MB日本4-家宽
   - 0.25MB日本5-家宽
   - 0.23MB日本6-家宽
-  - 10.1MB日本2-本地家宽
-  - 5.6MB日本3-本地家宽
-  - 4.2MB日本4-本地家宽
-  - 3.1MB日本5-本地家宽
-  - 2.9MB日本6-本地家宽
-  - SSTP2.0MB日本1-本地家宽
-  - 9.5MB日本7-本地家宽
-  - 9.3MB日本8-本地家宽
-- name: JP-推荐-Auto
-  type: url-test
+  - 0.67MB日本1-本地家宽
+  - 0.62MB日本2-本地家宽
+  - 0.58MB日本3-本地家宽
+  - 0.56MB日本4-本地家宽
+  - 0.56MB日本5-本地家宽
+  - 0.56MB日本6-本地家宽
+  - 0.55MB日本7-本地家宽
+  - 0.54MB日本8-本地家宽
+- name: JP-稳定-Auto
+  type: fallback
   url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
+  interval: 60
+  timeout: 5000
+  lazy: false
   proxies:
-  - 9.5MB日本7-本地家宽
-  - 5.6MB日本3-本地家宽
-  - 3.1MB日本5-本地家宽
-  - 10.7MB日本1-本地家宽
-  - 10.1MB日本2-本地家宽
-  - 4.2MB日本4-本地家宽
-  - 0.23MB日本6-家宽
+  - 0.56MB日本5-本地家宽
   - 0.29MB日本3-家宽
+  - 0.56MB日本6-本地家宽
+  - 0.23MB日本6-家宽
+  - 0.58MB日本3-本地家宽
+  - 0.55MB日本7-本地家宽
+  - 0.62MB日本2-本地家宽
+  - 0.56MB日本4-本地家宽
+- name: JP-推荐-Auto
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  interval: 60
+  timeout: 5000
+  lazy: false
+  proxies:
+  - 0.55MB日本7-本地家宽
+  - 0.58MB日本3-本地家宽
+  - 0.56MB日本5-本地家宽
+  - 0.29MB日本3-家宽
+  - 0.56MB日本6-本地家宽
+  - 0.56MB日本4-本地家宽
+  - 0.62MB日本2-本地家宽
+  - 0.23MB日本6-家宽
 - name: JP-纯净-Auto
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
+  interval: 120
+  tolerance: 100
+  lazy: false
   proxies:
-  - SSTP1.7MB日本2-本地家宽
-  - 10.7MB日本1-本地家宽
-  - 0.29MB日本2-家宽
   - 0.29MB日本3-家宽
   - 0.23MB日本6-家宽
-  - 10.1MB日本2-本地家宽
-  - 5.6MB日本3-本地家宽
-  - 4.2MB日本4-本地家宽
-  - 3.1MB日本5-本地家宽
-  - 9.5MB日本7-本地家宽
+  - 0.62MB日本2-本地家宽
+  - 0.58MB日本3-本地家宽
+  - 0.56MB日本4-本地家宽
+  - 0.56MB日本5-本地家宽
+  - 0.56MB日本6-本地家宽
+  - 0.55MB日本7-本地家宽
 - name: JP-快速-Auto
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
+  interval: 120
+  tolerance: 100
+  lazy: false
   proxies:
-  - 9.3MB日本8-本地家宽
-  - 9.5MB日本7-本地家宽
-  - 0.25MB日本5-家宽
-  - 5.6MB日本3-本地家宽
-  - 3.1MB日本5-本地家宽
-  - 10.7MB日本1-本地家宽
   - 0.28MB日本4-家宽
-  - 10.1MB日本2-本地家宽
+  - 0.55MB日本7-本地家宽
+  - 0.67MB日本1-本地家宽
+  - 0.58MB日本3-本地家宽
+  - 0.56MB日本5-本地家宽
+  - 0.29MB日本3-家宽
+  - 0.25MB日本5-家宽
+  - 0.56MB日本6-本地家宽
 - name: JP-全部-Auto
   type: url-test
   url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
+  interval: 120
+  tolerance: 100
+  lazy: false
   proxies:
-  - SSTP1.7MB日本2-本地家宽
   - SSTP日本3-家宽
   - SSTP日本4-家宽
-  - 10.7MB日本1-本地家宽
   - 0.29MB日本2-家宽
   - 0.29MB日本3-家宽
   - 0.28MB日本4-家宽
   - 0.25MB日本5-家宽
   - 0.23MB日本6-家宽
-  - 10.1MB日本2-本地家宽
-  - 5.6MB日本3-本地家宽
-  - 4.2MB日本4-本地家宽
-  - 3.1MB日本5-本地家宽
-  - 2.9MB日本6-本地家宽
-  - SSTP2.0MB日本1-本地家宽
-  - 9.5MB日本7-本地家宽
-  - 9.3MB日本8-本地家宽
+  - 0.67MB日本1-本地家宽
+  - 0.62MB日本2-本地家宽
+  - 0.58MB日本3-本地家宽
+  - 0.56MB日本4-本地家宽
+  - 0.56MB日本5-本地家宽
+  - 0.56MB日本6-本地家宽
+  - 0.55MB日本7-本地家宽
+  - 0.54MB日本8-本地家宽
 - name: 全球直连
   type: select
   proxies:
