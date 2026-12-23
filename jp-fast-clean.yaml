@@ -1,7 +1,7 @@
-# 日本专用 Clash/mihomo 订阅（2026-12-23 更新，共 35 个节点）
-# 本机 IP 直连实测筛选：TURN 家宽 12 个 + 快捷 23 个
-# 说明：JP-纯净-Auto=低风控 TURN；JP-家宽-Auto/JP-快捷-Auto=按分类；JP-Select 手动选择
-# 旧的 anytls 快速节点（t11-a.app）当天实测全部 504，已移除
+# 日本专用 Clash/mihomo 订阅（2026-12-23 更新，共 33 个节点）
+# 本机 IP 直连实测筛选：TURN 家宽 11 个 + 快捷 22 个
+# 分组：JP-极速-Auto=低风控+实测速度最快的 8 个；JP-纯净-Auto=低风控 TURN；JP-家宽-Auto/JP-快捷-Auto=按分类；JP-Select 手动选择
+# 2026-12-23 22:05 重测：删除了风控 81 的 JP-家宽-06 和实测速度 0 的 JP-快捷-N1
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -94,20 +94,6 @@ proxies:
   network: ws
   ws-opts:
     path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABw1LWFAbAwBXTVcAVxIbEhJCRxZDWR4AUV0Z
-    headers:
-      Host: www.zzh9.cc.cd
-- name: JP-家宽-06
-  server: 172.66.47.24
-  port: 443
-  type: vless
-  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
-  tls: true
-  skip-cert-verify: false
-  servername: www.zzh9.cc.cd
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABwBLUFwFHwJVUUgDUQIVHEBdWhAVQRcHUlJcUA==
     headers:
       Host: www.zzh9.cc.cd
 - name: JP-家宽-07
@@ -348,20 +334,6 @@ proxies:
     path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAChdXUFMbBQBIUl8HRBwVQA1fQUBbUBkDXhg=
     headers:
       Host: www.zzh9.cc.cd
-- name: JP-快捷-N1
-  server: 172.66.47.24
-  port: 443
-  type: vless
-  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
-  tls: true
-  skip-cert-verify: false
-  servername: www.zzh9.cc.cd
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABgBLU1QHHwJeUEgDVAgVHEBdWhAVQRcHUlJcUA==
-    headers:
-      Host: www.zzh9.cc.cd
 - name: JP-家宽-N1
   server: 172.66.44.232
   port: 443
@@ -520,6 +492,7 @@ proxy-groups:
 - name: JP-Select
   type: select
   proxies:
+  - JP-极速-Auto
   - JP-纯净-Auto
   - JP-家宽-Auto
   - JP-快捷-Auto
@@ -529,7 +502,6 @@ proxy-groups:
   - JP-家宽-03
   - JP-家宽-04
   - JP-家宽-05
-  - JP-家宽-06
   - JP-家宽-07
   - JP-家宽-08
   - JP-快捷-01
@@ -547,7 +519,6 @@ proxy-groups:
   - JP-快捷-13
   - JP-快捷-14
   - JP-快捷-15
-  - JP-快捷-N1
   - JP-家宽-N1
   - JP-快捷-N2
   - JP-家宽-N2
@@ -559,6 +530,20 @@ proxy-groups:
   - JP-快捷-N7
   - JP-快捷-N8
   - JP-家宽-N4
+- name: JP-极速-Auto
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP-家宽-N3
+  - JP-快捷-N8
+  - JP-家宽-03
+  - JP-家宽-08
+  - JP-快捷-06
+  - JP-快捷-08
+  - JP-家宽-04
+  - JP-快捷-N7
 - name: JP-纯净-Auto
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -611,7 +596,6 @@ proxy-groups:
   - JP-快捷-08
   - JP-快捷-09
   - JP-快捷-10
-  - JP-快捷-N1
   - JP-快捷-N2
   - JP-快捷-N3
   - JP-快捷-N5
