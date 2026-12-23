@@ -1,0 +1,625 @@
+# 日本专用 Clash/mihomo 订阅（2026-12-23 更新，共 33 个节点）
+# 本机 IP 直连实测筛选：TURN 家宽 11 个 + 快捷 22 个
+# 分组：JP-极速-Auto=低风控+实测速度最快的 8 个；JP-纯净-Auto=低风控 TURN；JP-家宽-Auto/JP-快捷-Auto=按分类；JP-Select 手动选择
+# 2026-12-23 22:05 重测：删除了风控 81 的 JP-家宽-06 和实测速度 0 的 JP-快捷-N1
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+dns:
+  enable: true
+  listen: 0.0.0.0:1053
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  proxy-server-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+proxies:
+- name: JP-家宽-01
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRBAXSEoLWF5IFQlARlwWFUcZE0MHEBVFCUJTElgPQQcSFw8YRA0LXkwLWF5IFQlAAwhUT1QCAB1XWlIcVwUHEk4PRQ0TFw8OVVFTFUU=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-02
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAw9VT1cAAB1UVlccXgcVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-03
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAwhVT1AbBQdIUlcCRBwVQA1fQUBbUBkDXhg=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-04
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAtXT1QFHwJeVkgGRBwVQA1fQUBbUBkDXhg=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-05
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABw1LWFAbAwBXTVcAVxIbEhJCRxZDWR4AUV0Z
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-07
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRBAXSEoLWF5IFQlARlwWFUcZE0MHEBVFCUJTElgPQQcSFw8YRA0LXkwLWF5IFQlAAwhUT1QCAB1XWlIcVwUHEk4PRQ0TFw8OVVFTFEU=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-08
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABw1LU1YNHwZUTVcCVBIbEhJCRxZDWR4AUV0Z
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-01
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAw9UT1YGHwFUUEgHVBIbEhJCRxZDWR4AUV0Z
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-02
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAwpRT1QHAx1XUFEcUwAVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-03
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAw9LVEsABB1XW1cQShJHXxBZF1hSVxoMGw==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-04
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABgpLUFMGHwJfVkgDXwgVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-05
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABg5LU1EAHwJTTVMGRBwVQA1fQUBbUBkDXhg=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-06
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAwldT1QDAR1XUFIcVwAHEk4PRQ0TFw8OVVFTFUU=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-07
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAwBWT1YHHwJSW0gAVQAVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-08
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAwtRT1cECB1XVFMcVwMOEk4PRQ0TFw8OVVFTFUU=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-09
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlXT1cECR1TU0gGVhIbEhJCRxZDWR4AUV0Z
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-10
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlXT1cECR1TU0gGUxIbEhJCRxZDWR4AUV0Z
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-11
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAwxWT1QHBh1XVEgAXxIbEhJCRxZDWR4AUV0Z
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-12
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAw9VT1QDHwFXWkgDVQYVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-13
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABgxLVlIbCR1XVVAQShJHXxBZF1hSVxoMGw==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-14
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlST1QBCR1XU1McVwMAEk4PRQ0TFw8OVVFTFUU=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-15
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAChdXUFMbBQBIUl8HRBwVQA1fQUBbUBkDXhg=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-N1
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABwtLUFwHHwpUTVQAVBIbEhJCRxZDWR4AUV0Z
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-N2
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAhVT1QNCB1UVlUcVAMHEk4PRQ0TFw8OVVFTFUU=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-N2
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAwhUT1QCAB1XWlIcVAMHEk4PRQ0TFw8OVVFTFBRHTEBIRV0DX1xHW0dBVEASQUoQFlFEQxVCRwZDWQ9AAxYQD0U=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-N3
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAw5XT1cGBB1UU1QcVQEVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-N3
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAwtVT1QGBh1XVV8cXgUVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-N4
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlLU1IbAwFfTVQCXhIbEhJCRxZDWR4AUV0Z
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-N5
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlXT1cHCR1XWlQcVwgHEk4PRQ0TFw8OVVFTFUU=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-N6
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlWT1QNAh1SUEgAVQAVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-N7
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlWT1QNAh1SUEgAVQUVHEBdWhAVQRcHUlJcUA==
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-快捷-N8
+  server: 172.66.47.24
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlXT1cHCR1XWlQcVwcHEk4PRQ0TFw8OVVFTFUU=
+    headers:
+      Host: www.zzh9.cc.cd
+- name: JP-家宽-N4
+  server: 172.66.44.232
+  port: 443
+  type: vless
+  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  tls: true
+  skip-cert-verify: false
+  servername: www.zzh9.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAw9VT1cAAB1UU1QcVAIEEk4PRQ0TFw8OVVFTFUU=
+    headers:
+      Host: www.zzh9.cc.cd
+proxy-groups:
+- name: JP-Select
+  type: select
+  proxies:
+  - JP-极速-Auto
+  - JP-纯净-Auto
+  - JP-家宽-Auto
+  - JP-快捷-Auto
+  - DIRECT
+  - JP-家宽-01
+  - JP-家宽-02
+  - JP-家宽-03
+  - JP-家宽-04
+  - JP-家宽-05
+  - JP-家宽-07
+  - JP-家宽-08
+  - JP-快捷-01
+  - JP-快捷-02
+  - JP-快捷-03
+  - JP-快捷-04
+  - JP-快捷-05
+  - JP-快捷-06
+  - JP-快捷-07
+  - JP-快捷-08
+  - JP-快捷-09
+  - JP-快捷-10
+  - JP-快捷-11
+  - JP-快捷-12
+  - JP-快捷-13
+  - JP-快捷-14
+  - JP-快捷-15
+  - JP-家宽-N1
+  - JP-快捷-N2
+  - JP-家宽-N2
+  - JP-快捷-N3
+  - JP-家宽-N3
+  - JP-快捷-N4
+  - JP-快捷-N5
+  - JP-快捷-N6
+  - JP-快捷-N7
+  - JP-快捷-N8
+  - JP-家宽-N4
+- name: JP-极速-Auto
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP-家宽-N3
+  - JP-快捷-N8
+  - JP-家宽-03
+  - JP-家宽-08
+  - JP-快捷-06
+  - JP-快捷-08
+  - JP-家宽-04
+  - JP-快捷-N7
+- name: JP-纯净-Auto
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP-家宽-01
+  - JP-家宽-02
+  - JP-家宽-03
+  - JP-家宽-04
+  - JP-家宽-05
+  - JP-家宽-07
+  - JP-家宽-08
+  - JP-快捷-08
+  - JP-家宽-N1
+  - JP-快捷-N2
+  - JP-家宽-N2
+  - JP-家宽-N3
+  - JP-快捷-N5
+  - JP-快捷-N6
+  - JP-快捷-N7
+  - JP-快捷-N8
+  - JP-家宽-N4
+- name: JP-家宽-Auto
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP-家宽-01
+  - JP-家宽-02
+  - JP-家宽-03
+  - JP-家宽-04
+  - JP-家宽-05
+  - JP-家宽-07
+  - JP-家宽-08
+  - JP-家宽-N1
+  - JP-家宽-N2
+  - JP-家宽-N3
+  - JP-家宽-N4
+- name: JP-快捷-Auto
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP-快捷-01
+  - JP-快捷-03
+  - JP-快捷-06
+  - JP-快捷-08
+  - JP-快捷-09
+  - JP-快捷-10
+  - JP-快捷-N2
+  - JP-快捷-N3
+  - JP-快捷-N5
+  - JP-快捷-N6
+  - JP-快捷-N7
+  - JP-快捷-N8
+- name: 全球直连
+  type: select
+  proxies:
+  - DIRECT
+- name: 全球拦截
+  type: select
+  proxies:
+  - REJECT
+- name: 漏网之鱼
+  type: select
+  proxies:
+  - JP-Select
+  - DIRECT
+rules:
+- DOMAIN-SUFFIX,local,全球直连
+- IP-CIDR,127.0.0.0/8,全球直连,no-resolve
+- IP-CIDR,10.0.0.0/8,全球直连,no-resolve
+- IP-CIDR,172.16.0.0/12,全球直连,no-resolve
+- IP-CIDR,192.168.0.0/16,全球直连,no-resolve
+- IP-CIDR,100.64.0.0/10,全球直连,no-resolve
+- MATCH,JP-Select
