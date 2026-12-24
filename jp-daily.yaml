@@ -1,4 +1,4 @@
-# 日本每日精选（2026-12-24 09:41 北京时间更新，共 14 个实测可用节点）
+# 日本每日精选（2026-12-24 18:49 北京时间更新，共 15 个实测可用节点）
 # 来源：edpsfna4k 的 edgetunnel 订阅（日本候选 15 个），自动实测
 # 稳定性：每个节点测 3 轮连通；JP-稳定-Auto=多轮全通+干净+家宽优选的 fallback 组（当前节点失效才切换）
 # 分组：JP-推荐-Auto=干净家宽（多轮稳定优先）；JP-纯净-Auto=fraud<=30；JP-快速-Auto=带宽最高；JP-全部-Auto=全部可用
@@ -55,6 +55,23 @@ proxies:
   network: ws
   ws-opts:
     path: /video/HkAXGBRWFFkPEhASRg8YERdASEpcAAlIRw5GRBNcQU8RFQUQFhUMEwARDEFbEQ1EGg9cXBFHQ1lfBEYXR0QRUA9bAE5FFQpOU1ZNDhRWWARaTw0DQg8YERJcX0wQW1AZVkk=
+    headers:
+      Host: edpxpsm57.pages.dev
+  ech-opts:
+    enable: true
+    query-server-name: cloudflare-ech.com
+- name: 0.29MB日本2-家宽
+  server: 104.17.220.104
+  port: 443
+  type: vless
+  uuid: ebcad36c-acf6-43b3-82ad-e4d2c2cc3edc
+  tls: true
+  skip-cert-verify: false
+  servername: edpxpsm57.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /video/HkAXGBRWFFkPFRYUWA8YERdASEpcAAlIRw5GRgZBF0EfRxQCFhEUDhZXFFkPFQYVQg8YEQpcXkxcAAlIRw5GA1IDTVIEVEpSXFZNU1cDFE8PEQwUQg8OAFYEFEU=
     headers:
       Host: edpxpsm57.pages.dev
   ech-opts:
@@ -276,6 +293,7 @@ proxy-groups:
   - DIRECT
   - SSTP日本3-家宽
   - SSTP日本4-家宽
+  - 0.29MB日本2-家宽
   - 0.29MB日本3-家宽
   - 0.28MB日本4-家宽
   - 0.25MB日本5-家宽
@@ -295,13 +313,14 @@ proxy-groups:
   timeout: 5000
   lazy: false
   proxies:
-  - 0.29MB日本3-家宽
   - 0.56MB日本5-本地家宽
+  - 0.56MB日本6-本地家宽
+  - 0.29MB日本3-家宽
   - 0.23MB日本6-家宽
+  - 0.29MB日本2-家宽
   - 0.58MB日本3-本地家宽
+  - 0.28MB日本4-家宽
   - 0.55MB日本7-本地家宽
-  - 0.62MB日本2-本地家宽
-  - 0.56MB日本4-本地家宽
 - name: JP-推荐-Auto
   type: fallback
   url: https://www.gstatic.com/generate_204
@@ -309,13 +328,14 @@ proxy-groups:
   timeout: 5000
   lazy: false
   proxies:
-  - 0.29MB日本3-家宽
-  - 0.56MB日本5-本地家宽
-  - 0.55MB日本7-本地家宽
   - 0.56MB日本4-本地家宽
-  - 0.62MB日本2-本地家宽
+  - 0.29MB日本2-家宽
   - 0.58MB日本3-本地家宽
-  - 0.23MB日本6-家宽
+  - 0.56MB日本5-本地家宽
+  - 0.62MB日本2-本地家宽
+  - 0.56MB日本6-本地家宽
+  - 0.28MB日本4-家宽
+  - 0.29MB日本3-家宽
 - name: JP-纯净-Auto
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -323,12 +343,15 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
+  - 0.29MB日本2-家宽
   - 0.29MB日本3-家宽
+  - 0.28MB日本4-家宽
   - 0.23MB日本6-家宽
   - 0.62MB日本2-本地家宽
   - 0.58MB日本3-本地家宽
   - 0.56MB日本4-本地家宽
   - 0.56MB日本5-本地家宽
+  - 0.56MB日本6-本地家宽
   - 0.55MB日本7-本地家宽
 - name: JP-快速-Auto
   type: url-test
@@ -338,12 +361,12 @@ proxy-groups:
   lazy: false
   proxies:
   - 0.67MB日本1-本地家宽
+  - 0.56MB日本4-本地家宽
   - 0.25MB日本5-家宽
-  - 0.28MB日本4-家宽
-  - 0.54MB日本8-本地家宽
-  - 0.29MB日本3-家宽
+  - 0.29MB日本2-家宽
+  - 0.58MB日本3-本地家宽
   - 0.56MB日本5-本地家宽
-  - 0.55MB日本7-本地家宽
+  - 0.62MB日本2-本地家宽
   - 0.56MB日本6-本地家宽
 - name: JP-全部-Auto
   type: url-test
@@ -354,6 +377,7 @@ proxy-groups:
   proxies:
   - SSTP日本3-家宽
   - SSTP日本4-家宽
+  - 0.29MB日本2-家宽
   - 0.29MB日本3-家宽
   - 0.28MB日本4-家宽
   - 0.25MB日本5-家宽
